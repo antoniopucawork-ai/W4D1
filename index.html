@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Job Finder</title>
+  </head>
+  <body>
+    <main>
+      <section class="search-section">
+        <h1>Job Finder</h1>
+        <form id="searchForm">
+          <input type="text" id="title" placeholder="Search job title" />
+          <input type="text" id="location" placeholder="Search location" />
+          <button type="submit">Search</button>
+        </form>
+      </section>
+      <section class="results-section">
+        <table>
+          <thead>
+            <tr>
+              <th>Job Title</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody id="results"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
